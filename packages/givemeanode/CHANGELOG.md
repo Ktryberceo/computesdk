@@ -1,5 +1,13 @@
 # @computesdk/givemeanode
 
+## 1.2.28
+
+### Patch Changes
+
+- Updated dependencies [315fe3d]
+  - computesdk@4.1.28
+  - @computesdk/provider@2.1.34
+
 ## 1.2.27
 
 ### Patch Changes

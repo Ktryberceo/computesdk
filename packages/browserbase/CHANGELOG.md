@@ -1,5 +1,13 @@
 # @computesdk/browserbase
 
+## 0.3.40
+
+### Patch Changes
+
+- Updated dependencies [315fe3d]
+  - computesdk@4.1.28
+  - @computesdk/provider@2.1.34
+
 ## 0.3.39
 
 ### Patch Changes

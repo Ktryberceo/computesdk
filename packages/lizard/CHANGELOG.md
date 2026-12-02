@@ -1,5 +1,13 @@
 # @computesdk/lizard
 
+## 1.0.21
+
+### Patch Changes
+
+- Updated dependencies [315fe3d]
+  - computesdk@4.1.28
+  - @computesdk/provider@2.1.34
+
 ## 1.0.20
 
 ### Patch Changes

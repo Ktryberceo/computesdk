@@ -1,5 +1,13 @@
 # @computesdk/hopx
 
+## 0.2.58
+
+### Patch Changes
+
+- Updated dependencies [315fe3d]
+  - computesdk@4.1.28
+  - @computesdk/provider@2.1.34
+
 ## 0.2.57
 
 ### Patch Changes

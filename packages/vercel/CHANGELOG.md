@@ -1,5 +1,13 @@
 # @computesdk/vercel
 
+## 1.7.66
+
+### Patch Changes
+
+- Updated dependencies [315fe3d]
+  - computesdk@4.1.28
+  - @computesdk/provider@2.1.34
+
 ## 1.7.65
 
 ### Patch Changes

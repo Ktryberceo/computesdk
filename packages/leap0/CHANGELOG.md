@@ -1,5 +1,13 @@
 # @computesdk/leap0
 
+## 0.1.31
+
+### Patch Changes
+
+- Updated dependencies [315fe3d]
+  - computesdk@4.1.28
+  - @computesdk/provider@2.1.34
+
 ## 0.1.30
 
 ### Patch Changes

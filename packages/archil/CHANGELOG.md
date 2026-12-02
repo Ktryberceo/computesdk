@@ -1,5 +1,13 @@
 # @computesdk/archil
 
+## 0.4.43
+
+### Patch Changes
+
+- Updated dependencies [315fe3d]
+  - computesdk@4.1.28
+  - @computesdk/provider@2.1.34
+
 ## 0.4.42
 
 ### Patch Changes

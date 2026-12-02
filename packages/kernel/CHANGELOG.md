@@ -1,5 +1,13 @@
 # @computesdk/kernel
 
+## 0.2.41
+
+### Patch Changes
+
+- Updated dependencies [315fe3d]
+  - computesdk@4.1.28
+  - @computesdk/provider@2.1.34
+
 ## 0.2.40
 
 ### Patch Changes
